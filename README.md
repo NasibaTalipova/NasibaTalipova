@@ -1,8 +1,8 @@
 # Hi, I'm Nasiba Talipova 👋
 
-**Software Engineering Student · AI & Autonomous Systems · Full-Stack Development**
+**Software Engineer · AI & Autonomous Systems · Full-Stack Development · Cybersecurity Enthusiast**
 
-I am a software engineering student based in Istanbul, Türkiye, interested in building reliable, practical software that connects intelligent systems with real-world applications. I enjoy working with multidisciplinary teams, solving engineering problems and continuously learning new technologies.
+I am a software engineer based in Istanbul, Türkiye, interested in building reliable, practical software that connects intelligent systems with real-world applications. I enjoy working with multidisciplinary teams, solving engineering problems and continuously learning new technologies.
 
 **Open to internships and junior software engineering opportunities.**
 
@@ -13,7 +13,7 @@ I am a software engineering student based in Istanbul, Türkiye, interested in b
 | Artificial Intelligence | Computer vision, object detection and machine learning |
 | Autonomous Systems | Robotics software, perception and decision-making |
 | Full-Stack Development | Responsive web applications, APIs and databases |
-| Cybersecurity | Learning security fundamentals and secure software development |
+| Cybersecurity | Interested in cybersecurity, security fundamentals and secure software development |
 
 ## Technical toolkit
 
