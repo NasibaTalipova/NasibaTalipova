@@ -32,6 +32,18 @@ I am a software engineer based in Istanbul, Türkiye, interested in building rel
 
 I am building my public portfolio with documented, reproducible projects. Some team work is private and is not included here.
 
+## Featured projects
+
+| Project | Focus |
+| --- | --- |
+| [Cyber Threat Monitor](https://github.com/NasibaTalipova/cyber-threat-monitor) | Defensive authentication-log analysis · Python |
+| [AI Resume Analyzer](https://github.com/NasibaTalipova/ai-resume-analyzer) | Explainable skill coverage API · FastAPI |
+| [Autonomous Vehicle Simulator](https://github.com/NasibaTalipova/autonomous-vehicle-simulator) | A* path planning and illustrative safety states · Python |
+| [Smart Job Tracker](https://github.com/NasibaTalipova/smart-job-tracker) | Local full-stack application · FastAPI, SQLite, JavaScript |
+| [Smart Air Quality Monitor](https://github.com/NasibaTalipova/smart-air-quality-monitor) | Synthetic IoT sensor monitoring · Python |
+
+These are AI-assisted educational portfolio prototypes with reproducible examples, English documentation and automated tests. Private team work and data are not included.
+
 ## Currently learning
 
 - Software architecture, testing and clean code
@@ -41,3 +53,4 @@ I am building my public portfolio with documented, reproducible projects. Some t
 ---
 
 **Let's connect:** [GitHub](https://github.com/NasibaTalipova) · Open to collaboration and learning opportunities.
+
