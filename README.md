@@ -34,23 +34,16 @@ I am building my public portfolio with documented, reproducible projects. Some t
 
 ## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [Cyber Threat Monitor](https://github.com/NasibaTalipova/cyber-threat-monitor) | Defensive authentication-log analysis · Python |
-| [AI Resume Analyzer](https://github.com/NasibaTalipova/ai-resume-analyzer) | Explainable skill coverage API · FastAPI |
-| [Autonomous Vehicle Simulator](https://github.com/NasibaTalipova/autonomous-vehicle-simulator) | A* path planning and illustrative safety states · Python |
-| [Smart Job Tracker](https://github.com/NasibaTalipova/smart-job-tracker) | Local full-stack application · FastAPI, SQLite, JavaScript |
-| [Smart Air Quality Monitor](https://github.com/NasibaTalipova/smart-air-quality-monitor) | Synthetic IoT sensor monitoring · Python |
+| Project | Focus | Demo |
+| --- | --- | --- |
+| [Cyber Threat Monitor](https://github.com/NasibaTalipova/cyber-threat-monitor) | Defensive authentication-log analysis · Python | [Live demo](https://nasibatalipova.github.io/cyber-threat-monitor/) |
+| [AI Resume Analyzer](https://github.com/NasibaTalipova/ai-resume-analyzer) | Explainable skill coverage API · FastAPI | [Live demo](https://nasibatalipova.github.io/ai-resume-analyzer/) |
+| [Autonomous Vehicle Simulator](https://github.com/NasibaTalipova/autonomous-vehicle-simulator) | A* path planning and illustrative safety states · Python | [Live demo](https://nasibatalipova.github.io/autonomous-vehicle-simulator/) |
+| [Smart Job Tracker](https://github.com/NasibaTalipova/smart-job-tracker) | Local full-stack application · FastAPI, SQLite, JavaScript | [Live demo](https://nasibatalipova.github.io/smart-job-tracker/) |
+| [Smart Air Quality Monitor](https://github.com/NasibaTalipova/smart-air-quality-monitor) | Synthetic IoT sensor monitoring · Python | [Live demo](https://nasibatalipova.github.io/smart-air-quality-monitor/) |
 
 These are AI-assisted educational portfolio prototypes with reproducible examples, English documentation and automated tests. Private team work and data are not included.
 
 ## Currently learning
 
 - Software architecture, testing and clean code
-- Cybersecurity foundations and secure development
-- Reliable communication and control in autonomous systems
-
----
-
-**Let's connect:** [GitHub](https://github.com/NasibaTalipova) · Open to collaboration and learning opportunities.
-
